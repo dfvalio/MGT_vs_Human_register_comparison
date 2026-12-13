@@ -1,0 +1,7 @@
+domain,n_documents,agents,F_statistic,p_value,n_permutations,significant_05
+arxiv_papers,5123,gemma2_9b | gpt-4o-mini | human,13.190107010027216,0.0001,9999,True
+blog_authorship_corpus,11162,gemma2_9b | gpt-4o-mini | human,119.09647863949313,0.0001,9999,True
+cnn_news,12482,gemma2_9b | gpt-4o-mini | human,246.91672049052852,0.0001,9999,True
+euro_court_cases,5750,gemma2_9b | gpt-4o-mini | human,64.59841581003275,0.0001,9999,True
+house_of_commons,8501,gemma2_9b | gpt-4o-mini | human,4.959919691340314,0.009,9999,True
+student_essays,26624,gemma2_9b | gpt-4o-mini | human,1168.0691840762402,0.0001,9999,True
